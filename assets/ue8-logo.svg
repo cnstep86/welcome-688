@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="Tech and Finance Guides">
+  <defs>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10345c"/>
+      <stop offset="0.55" stop-color="#0a1f3a"/>
+      <stop offset="1" stop-color="#06121f"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.52" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 5.5H6" stroke="#67e8f9" stroke-opacity="0.12" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- 科技芯片标识 -->
+  <rect x="2" y="4" width="56" height="56" rx="0" fill="url(#chip)" stroke="url(#neon)" stroke-width="1.6"/>
+  <rect x="2" y="4" width="56" height="56" rx="0" fill="url(#scan)"/>
+  <path d="M10 19v-6a3 3 0 0 1 3-3h7M50 19v-6a3 3 0 0 0-3-3h-7M10 45v6a3 3 0 0 0 3 3h7M50 45v6a3 3 0 0 1-3 3h-7" fill="none" stroke="#22d3ee" stroke-opacity="0.75" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M19 21v13a9 9 0 0 0 18 0V21" fill="none" stroke="url(#neon)" stroke-width="4.6" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M28 43v7M23 50h10" fill="none" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+  <circle cx="28" cy="50" r="2" fill="#22d3ee"/>
+
+  <!-- 科技感文字 -->
+  <text x="72" y="39" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="2.5" fill="url(#neon)" filter="url(#glow)">T&amp;F</text>
+  <text x="73" y="55" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.4" fill="#6c8fb8">TECH &amp; FINANCE</text>
+  <path d="M73 58.5h88" stroke="url(#line)" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="167" cy="58.5" r="1.8" fill="#22d3ee"/>
+  <circle cx="175" cy="58.5" r="1.1" fill="#3b82f6" opacity="0.7"/>
+</svg>
